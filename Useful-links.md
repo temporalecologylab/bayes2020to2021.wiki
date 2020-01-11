@@ -5,3 +5,5 @@
 1. Code examples from the book in plain text: code.txt
 1. Examples translated to brms syntax: Statistical Rethinking with brms, ggplot2, and the tidyverse
 1. All code examples as raw Stan
+
+[Our lab page with books and links](https://github.com/temporalecologylab/labgit/wiki/Stats-books-and-links)
