@@ -1,0 +1,7 @@
+[Main page for Statistical Rethinking](https://xcelab.net/rm/statistical-rethinking/), which includes:
+1. Lectures and slides from Winter 2019 materials (new book)
+1. Recorded Lectures: Fall 2017, Winter 2015
+1. Code and examples as an R package: rethinking (github repository)
+1. Code examples from the book in plain text: code.txt
+1. Examples translated to brms syntax: Statistical Rethinking with brms, ggplot2, and the tidyverse
+1. All code examples as raw Stan
