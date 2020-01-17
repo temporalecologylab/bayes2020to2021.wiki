@@ -1,3 +1,10 @@
+At your first project presentation please present:
+1. An overview of your questions/aim and why it's interesting.
+1. A very brief overview of your real data.
+1. Completed simulated data (with plots etc.)
+1. Prior predictive checks (if possible).
+You'll have about 30 minutes for each project presentation, so aim for a talk no talk longer than 20 minutes. 
+
 Dan: Common garden hysteranthy.
 
 Mira: Duration of interphenophases changes over time.
