@@ -1,6 +1,7 @@
 _At your first project presentation please present:_
 1. An overview of your questions/aim and why it's interesting.
-1. A very brief overview of your real data.
+1. A brief overview of your real data.
+1. A brief overview of what sort of model you think you'll fit.
 1. Completed simulated data (with plots etc.)
 1. Prior predictive checks (if possible).
 You'll have about 30 minutes for each project presentation, so aim for a talk no talk longer than 20 minutes. 
