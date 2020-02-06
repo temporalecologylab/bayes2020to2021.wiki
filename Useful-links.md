@@ -1,3 +1,5 @@
+[Vocabulary page (from 2015, Gelman & Hill)](https://github.com/lizzieinvancouver/gelmanhill/wiki/Vocabulary)
+
 [Main page for Statistical Rethinking](https://xcelab.net/rm/statistical-rethinking/), which includes:
 1. Lectures and slides from Winter 2019 materials (new book)
 1. Recorded Lectures: Fall 2017, Winter 2015
