@@ -10,4 +10,4 @@
 
 [Our lab page with books and links](https://github.com/temporalecologylab/labgit/wiki/Stats-books-and-links)
 
-Useful github repository of STAN model version of statistical rethinking models (https://github.com/ssp3nc3r/rethinking)
+[Useful github repository of STAN model version of statistical rethinking models](https://github.com/ssp3nc3r/rethinking)
