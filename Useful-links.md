@@ -9,3 +9,5 @@
 1. All code examples as raw Stan
 
 [Our lab page with books and links](https://github.com/temporalecologylab/labgit/wiki/Stats-books-and-links)
+
+[useful github repository of STAN model version of statistical rethinking models] (https://github.com/ssp3nc3r/rethinking)
