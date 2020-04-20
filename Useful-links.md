@@ -9,7 +9,8 @@ You asked for it! [A primer (a big one) on Stan](https://betanalpha.github.io/as
 1. Code examples from the book in plain text: code.txt
 1. Examples translated to brms syntax: Statistical Rethinking with brms, ggplot2, and the tidyverse
 1. All code examples as raw Stan
+1. Side note: New edition of Statistical Rethinking is available online through UBC and Harvard libraries
 
 [Our lab page with books and links](https://github.com/temporalecologylab/labgit/wiki/Stats-books-and-links)
 
-[Useful github repository of STAN model version of statistical rethinking models](https://github.com/ssp3nc3r/rethinking)
+[Useful github repository of Stan model version of statistical rethinking models](https://github.com/ssp3nc3r/rethinking)
