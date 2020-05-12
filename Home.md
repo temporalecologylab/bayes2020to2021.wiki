@@ -7,4 +7,5 @@ Welcome to the bayes2020 wiki!
 * 28 April: Faith and Mira again!
 * _5 May: Cancelled due to field work_
 * 12 May: Cat and Geoff present
-* 19 Ma: There will be likely class! At least for Cat, Geoff and Lizzie. Topic TBA.
+* 19 May: Geoff and Lizzie present
+* 26 May: Cat and someone else present
