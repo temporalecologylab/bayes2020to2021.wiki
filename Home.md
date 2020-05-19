@@ -8,4 +8,4 @@ Welcome to the bayes2020 wiki!
 * _5 May: Cancelled due to field work_
 * 12 May: Cat and Geoff present
 * 19 May: Geoff and Lizzie present
-* 26 May: Cat and someone else present
+* 26 May: Cat and Geoff or Lizzie
