@@ -10,6 +10,6 @@ Welcome to the bayes2020 wiki!
 * 19 May: Geoff and Lizzie present
 * 26 May: Cat and Geoff or Lizzie
 * 3 June: Geoff and Cat
-* 9 June: _Cancelled_
+* _9 June: Cancelled_
 * 16 June: Cat and Mira
 * 23 June: Faith?
