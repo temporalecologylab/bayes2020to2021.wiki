@@ -13,5 +13,6 @@ Welcome to the bayes2020 wiki!
 * _9 June: Cancelled_
 * 16 June: Cat and Mira (Lizzie attends if it's bad weather)
 * 23 June: Faith? (Lizzie attends if it's bad weather)
-* 30 June: (Lizzie will not attend)
-* 7 July: (Lizzie is back! She should attend)
+* 30 June: Faith
+* 7 July: Cat
+* 14 July: Mira
