@@ -17,7 +17,9 @@ Welcome to the bayes2020 wiki!
 * 7 July: Cat
 * 14 July: Mira
 * 21 July: Geoff
-* 28 July: Lizzie (Lizzie cannot attend)
+* 28 July: Week off!
 * 4 Aug: Deirdre? If not, Faith and the cycle restarts. 
+* 11 Aug: Lizzie
+
 
 Folks are welcome to "piggyback" if urgent questions arise, hence just one presenter per week!
