@@ -17,7 +17,7 @@ Welcome to the bayes2020 wiki!
 * 7 July: Cat
 * 14 July: Mira
 * 21 July: Geoff
-* 28 July: Week off!
+* _28 July: Week off! Enjoy the sun_
 * 4 Aug: Deirdre? If not, Faith and the cycle restarts. 
 * 11 Aug: Lizzie
 
