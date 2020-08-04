@@ -19,7 +19,8 @@ Welcome to the bayes2020 wiki!
 * 21 July: Geoff
 * _28 July: Week off! Enjoy the sun_
 * 4 Aug: Deirdre? If not, Faith and the cycle restarts. 
-* 11 Aug: Lizzie
+* 11 Aug: Faith
+* 18 Aug: Lizzie?
 
 
 Folks are welcome to "piggyback" if urgent questions arise, hence just one presenter per week!
