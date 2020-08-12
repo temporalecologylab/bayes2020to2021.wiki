@@ -22,7 +22,7 @@ Welcome to the bayes2020 wiki!
 * 11 Aug: Faith
 * 18 Aug: Mira
 * _25 Aug: Week off! Enjoy the sun_
-* _1 Sep: Not sure, maybe off?_
+* _1 Sep: Week off unless you hear otherwise!_
 * 9 Sep: Back at it!
 
 
