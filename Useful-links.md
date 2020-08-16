@@ -14,3 +14,5 @@ You asked for it! [A primer (a big one) on Stan](https://betanalpha.github.io/as
 [Our lab page with books and links](https://github.com/temporalecologylab/labgit/wiki/Stats-books-and-links)
 
 [Useful github repository of Stan model version of statistical rethinking models](https://github.com/ssp3nc3r/rethinking)
+
+[Nested model example](http://rstudio-pubs-static.s3.amazonaws.com/64315_bc3a395edd104095a8384db8d9952f43.html)
