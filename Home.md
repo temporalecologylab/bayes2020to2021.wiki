@@ -1,6 +1,21 @@
 Welcome to the bayes2020 wiki!
 
 ### Schedule
+Plan is mainly models with the occasional really good paper or video or such (maybe every 6-8 weeks?)
+* Aki's course 
+* Ben Lambert's book
+* How to figure out if you have the data to test your model complexity
+* Tu/Th at 1pm PDT//4pm EDT (preference for Thursday if possible)
+
+Week of ...
+* 22 September: Faith (catch up on Faith's discourse [here](https://discourse.mc-stan.org/t/dose-response-model-with-partial-pooling-on-maximum-value/17086/12)
+* 28 September: Geoff
+* 5 October: Cat
+* 12 October: Mira
+* 19 October: Deirdre
+* 16 October: Lizzie
+
+### Schedule from post-Covid Spring 2020
 * 7 April: Cat and Mira
 * 14 April: Faith with Mira (Mira just gave quick update on equations)
 * 21 April: Cat and Geoff
