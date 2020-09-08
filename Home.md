@@ -13,7 +13,7 @@ Week of ...
 * 5 October: Cat
 * 12 October: Mira
 * 19 October: Deirdre
-* 16 October: Lizzie
+* 16 October: Lizzie?
 
 ### Schedule from post-Covid Spring 2020
 * 7 April: Cat and Mira
