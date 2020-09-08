@@ -8,7 +8,7 @@ Plan is mainly models with the occasional really good paper or video or such (ma
 * Tu/Th at 1pm PDT//4pm EDT (preference for Thursday if possible)
 
 Week of ...
-* 22 September: Faith (catch up on Faith's discourse [here](https://discourse.mc-stan.org/t/dose-response-model-with-partial-pooling-on-maximum-value/17086/12)
+* 22 September: Faith (catch up on Faith's discourse [here](https://discourse.mc-stan.org/t/dose-response-model-with-partial-pooling-on-maximum-value/17086/12))
 * 28 September: Geoff
 * 5 October: Cat
 * 12 October: Mira
