@@ -5,7 +5,7 @@ Plan is mainly models with the occasional really good paper or video or such (ma
 * Aki's course 
 * Ben Lambert's book
 * How to figure out if you have the data to test your model complexity
-* Write our own Hastings sampler
+* Write our own Metropolis-Hastings sampler (some links [here](https://umbertopicchini.wordpress.com/2017/12/18/tips-for-coding-a-metropolis-hastings-sampler/) and [here](https://stephens999.github.io/fiveMinuteStats/MH-examples1.html))
 * Tu/Th at 1pm PDT//4pm EDT (preference for Thursday if possible)
 
 Week of ...
