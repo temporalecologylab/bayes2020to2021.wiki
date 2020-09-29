@@ -5,6 +5,7 @@ Plan is mainly models with the occasional really good paper or video or such (ma
 * Aki's course 
 * Ben Lambert's book
 * How to figure out if you have the data to test your model complexity
+* Write our own Hastings sampler
 * Tu/Th at 1pm PDT//4pm EDT (preference for Thursday if possible)
 
 Week of ...
