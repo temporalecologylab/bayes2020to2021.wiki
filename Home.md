@@ -14,7 +14,10 @@ Week of ...
 * 5 October: Cat
 * 12 October: Mira
 * 19 October: Deirdre
-* 26 October: Lizzie?
+* 26 October: Cat -- Pop/Sp model (backup: reading option)
+* 3 November: Read something ... or Deirdre
+* 10 November: Geoff -- survival model
+* 17 November: Mira
 
 ### Schedule from post-Covid Spring 2020
 * 7 April: Cat and Mira
