@@ -14,7 +14,8 @@
 * [Philosophy and the practice of Bayesian statistics](http://www.stat.columbia.edu/~gelman/research/published/philosophy.pdf)
 
 ## Book chapters 
-_These are suggestions, we don't have them yet, so we need someone to volunteer to scan them or request from the library before we can read them._
+* [Intro to Modern Statistics for Biology](http://web.stanford.edu/class/bios221/book/introduction.html)
+_The below are suggestions, we don't have them yet, so we need someone to volunteer to scan them or request from the library before we can read them._
 * Rethinking, 2nd Ed, Splines in Chapter 4
 * Rethinking, 2nd Ed, Phylogenetic regression in Chapter 14
 * Rethinking, 2nd Ed, ODEs and more in Chapter 16
