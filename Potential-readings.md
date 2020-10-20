@@ -1,4 +1,4 @@
-## Stan Cases Studies
+## Stan case studies
 
 * [Multiple Species-Site Occupancy Model](https://mc-stan.org/users/documentation/case-studies/dorazio-royle-occupancy.html)
 * [Lotka Volterra](https://mc-stan.org/users/documentation/case-studies/lotka-volterra-predator-prey.html)
