@@ -14,7 +14,7 @@ Week of ...
 * 5 October: Cat
 * 12 October: Mira
 * 19 October: Deirdre
-* 26 October: Cat -- Pop/Sp model (backup: reading option)
+* 26 October: Cat -- Pop/Sp model (backup: reading option, [see list](https://github.com/lizzieinvancouver/bayes2020/wiki/Potential-readings))
 * 3 November: Read something ... or Deirdre
 * 10 November: Geoff -- survival model
 * 17 November: Mira
