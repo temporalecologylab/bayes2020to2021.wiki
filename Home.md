@@ -18,6 +18,8 @@ Week of ...
 * 3 November: Deirdre (NCP)
 * 10 November: Geoff -- survival model
 * 17 November: Mira
+* 24 November: Lizzie?
+* 1 December: Mira and Deirdre
 
 ### Schedule from post-Covid Spring 2020
 * 7 April: Cat and Mira
