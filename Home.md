@@ -8,6 +8,17 @@ Plan is mainly models with the occasional really good paper or video or such (ma
 * Write our own Metropolis-Hastings sampler (some links [here](https://umbertopicchini.wordpress.com/2017/12/18/tips-for-coding-a-metropolis-hastings-sampler/) and [here](https://stephens999.github.io/fiveMinuteStats/MH-examples1.html))
 * Tu/Th at 1pm PDT//4pm EDT (preference for Thursday if possible)
 
+It's 2021! ... week of 
+* 12 Jan -- we read a primer on Bayesian Stats
+* 19 Jan -- report back on [joint model reading/sleuthing](https://github.com/lizzieinvancouver/bayes2020/wiki/Joint-models)
+* 26 Jan 
+* 2 Feb
+* 9 Feb 
+* 16 Feb -- UBC on break
+* 23 Feb
+* 2 March
+* 9 March
+
 Week of ...
 * 22 September: Faith (catch up on Faith's discourse [here](https://discourse.mc-stan.org/t/dose-response-model-with-partial-pooling-on-maximum-value/17086/12))
 * 28 September: Geoff
