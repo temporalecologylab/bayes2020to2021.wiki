@@ -8,7 +8,7 @@ Plan is mainly models with the occasional really good paper or video or such (ma
 * Write our own Metropolis-Hastings sampler (some links [here](https://umbertopicchini.wordpress.com/2017/12/18/tips-for-coding-a-metropolis-hastings-sampler/) and [here](https://stephens999.github.io/fiveMinuteStats/MH-examples1.html))
 * Tu/Th at 1pm PDT//4pm EDT (preference for Thursday if possible)
 
-It's 2021! ... week of 
+## It's 2021! ... week of 
 * 12 Jan -- we read a primer on Bayesian Stats
 * 19 Jan -- report back on [joint model reading/sleuthing](https://github.com/lizzieinvancouver/bayes2020/wiki/Joint-models)
 * 26 Jan 
