@@ -5,11 +5,11 @@ Can someone do it regularly until we finish this (or just when we finish this?)?
 
 ## Joint modeling resources/notes
 
-[Discourse thread on me asking for resources](https://discourse.mc-stan.org/t/recommended-resources-on-what-i-keep-calling-a-joint-model/20032/4)
+[Discourse thread on me asking for resources](https://discourse.mc-stan.org/t/recommended-resources-on-what-i-keep-calling-a-joint-model/20032/4) -- Geoff/Cat read/skim MRI paper!
 
-From emails:
+From emails: Deirdre and Mira will look into cuts and if they do or don't apply to us ....
 * Gelman wrote, Hi, yes, this comes up in PK/PD models; see here: https://statmodeling.stat.columbia.edu/2020/01/08/how-to-cut-using-stan-if-you-must/
 * Then Jonah replied:
 > I'm not sure if you're in the same situation as the PK/PD models Andrew referenced. If you are then the issues related to "cut" from the post Andrew linked to are relevant, but there are also plenty of situations where it makes sense to do what you're describing without worrying about the issues related to "cut". I don't know enough about your application to say one way or the other, but if you don't have that concern then I would say it's clearly better to fit everything together in one big model like you were thinking. I can't think of any argument in favor of splitting it up if the PK/PD type concerns don't apply in your case (and they don't apply in many cases). 
 
-Random thought ... how is what we want to different from how observation models are used in [state space models](https://statmodeling.stat.columbia.edu/2019/04/15/state-space-models-in-stan/)?
+Random thought ... how is what we want to different from how observation models are used in [state space models](https://statmodeling.stat.columbia.edu/2019/04/15/state-space-models-in-stan/)? ... maybe also measurement models? Check both! -- Dan/Faith
