@@ -13,9 +13,9 @@ Plan is mainly models with the occasional really good paper or video or such (ma
 * 19 Jan -- report back on [joint model reading/sleuthing](https://github.com/lizzieinvancouver/bayes2020/wiki/Joint-models)
 * 26 Jan 
 * 2 Feb
-* 9 Feb 
+* 9 Feb -- Geoff
 * 16 Feb -- UBC on break
-* 23 Feb Faith
+* 23 Feb -- Faith
 * 2 March
 * 9 March
 
