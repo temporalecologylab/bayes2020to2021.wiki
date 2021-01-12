@@ -1,4 +1,5 @@
 ## We should copy all this to somewhere else! OSPREE? Lab git?
+Ideas/thoughts on where? Can someone do it regularly until we finish this (or just when we finish this?)?
 
 ## Joint modeling resources/notes
 
