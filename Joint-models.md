@@ -1,4 +1,6 @@
-**We should copy all this to somewhere else! OSPREE? Lab git?**
+## We should copy all this to somewhere else! OSPREE? Lab git?
+
+## Joint modeling resources/notes
 
 [Discourse thread on me asking for resources](https://discourse.mc-stan.org/t/recommended-resources-on-what-i-keep-calling-a-joint-model/20032/4)
 
