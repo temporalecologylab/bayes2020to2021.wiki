@@ -16,7 +16,7 @@ Plan is mainly models with the occasional really good paper or video or such (ma
 * 9 Feb -- Geoff
 * 16 Feb -- UBC on break
 * 23 Feb -- Faith
-* 2 March
+* 2 March -- Dan
 * 9 March
 
 Week of ...
