@@ -11,7 +11,7 @@ Plan is mainly models with the occasional really good paper or video or such (ma
 ## It's 2021! ... here's what we're doing the week of 
 * 12 Jan -- we read a primer on Bayesian Stats
 * 19 Jan -- report back on [joint model reading/sleuthing](https://github.com/lizzieinvancouver/bayes2020/wiki/Joint-models)
-* 26 Jan 
+* 26 Jan -- Cat
 * 2 Feb -- Deirdre 
 * 9 Feb -- Geoff
 * 16 Feb -- UBC on break
