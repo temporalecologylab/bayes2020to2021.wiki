@@ -17,7 +17,7 @@ Plan is mainly models with the occasional really good paper or video or such (ma
 * 16 Feb -- UBC on break
 * 23 Feb -- Faith
 * 2 March -- Dan
-* 9 March
+* 9 March -- Mira
 
 Week of ...
 * 22 September: Faith (catch up on Faith's discourse [here](https://discourse.mc-stan.org/t/dose-response-model-with-partial-pooling-on-maximum-value/17086/12))
