@@ -18,7 +18,8 @@ Random thought ... how is what we want to different from how observation models 
 ## More info 
 - We probably still need a good reference for joint estimation is best!
 
-- Cuts! Do the analysis for PK model, take the parameter estimates from PK model and stick into PD model. Uncertainty is not carried! You just take the point estimates. ('Cut' is a term in BUGS, INSERT BUGS LINK here) 
+- Cuts! Do the analysis for PK model, take the parameter estimates from PK model and stick into PD model. Uncertainty is not carried! You just take the point estimates. ('Cut' is a term in BUGS, INSERT BUGS LINK here) ([PK/PD models - Cuts in Bayesian graphical models](Cuts in Bayesian graphical models))
+- Andrew Gelman's blog: [Don't get me started on 'cuts'](https://statmodeling.stat.columbia.edu/2016/02/20/dont-get-me-started-on-cut/)
 
 - [BRMS measurement model](https://rdrr.io/cran/brms/man/me.html)
 
