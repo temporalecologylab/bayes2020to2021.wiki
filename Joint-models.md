@@ -14,7 +14,6 @@ Random thought ... how is what we want to different from how observation models 
 
 ## Terminology
 - 'Joint estimation' and `joint fitting' seem common... but still no reference.
-- 
 
 ## More info 
 - We probably still need a good reference for joint estimation is best!
