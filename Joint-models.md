@@ -13,10 +13,14 @@ From emails: **Deirdre/Mira** will look into cuts and if they do or don't apply 
 Random thought ... how is what we want to different from how observation models are used in [state space models](https://statmodeling.stat.columbia.edu/2019/04/15/state-space-models-in-stan/)? ... maybe also measurement models? Check both! -- **Dan/Faith**
 
 ## Terminology
-`Joint estimation'
+- 'Joint estimation' and `joint fitting' seem common... but still no reference.
+- 
 
 ## More info 
 - We probably still need a good reference for joint estimation is best!
 
 - Cuts! Do the analysis for PK model, take the parameter estimates from PK model and stick into PD model. Uncertainty is not carried! You just take the point estimates. ('Cut' is a term in BUGS, INSERT BUGS LINK here) 
 
+- [BRMS measurement model](https://rdrr.io/cran/brms/man/me.html)
+
+- [We're all doing state-space wrong in ecology (says UBC stats prof)](https://www.nature.com/articles/srep26677)
