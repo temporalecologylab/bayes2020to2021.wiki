@@ -3,7 +3,7 @@ _Thanks to Cat (backup of Deirdre) for backing this up elsewhere (maybe just wai
 
 ## Joint modeling resources/notes
 
-[Discourse thread on me asking for resources](https://discourse.mc-stan.org/t/recommended-resources-on-what-i-keep-calling-a-joint-model/20032/4) -- **Geoff/Cat** read/skim MRI paper!
+[Discourse thread on me asking for resources](https://discourse.mc-stan.org/t/recommended-resources-on-what-i-keep-calling-a-joint-model/20032/4) -- Geoff/Cat read/skim MRI paper! Recommend looking at equation 9 to see the joint likelihood.
 
 From emails: **Deirdre/Mira** will look into cuts and if they do or don't apply to us ....
 * Gelman wrote, Hi, yes, this comes up in PK/PD models; see here: https://statmodeling.stat.columbia.edu/2020/01/08/how-to-cut-using-stan-if-you-must/
@@ -14,3 +14,9 @@ Random thought ... how is what we want to different from how observation models 
 
 ## Terminology
 `Joint estimation'
+
+## More info 
+- We probably still need a good reference for joint estimation is best!
+
+- Cuts! Do the analysis for PK model, take the parameter estimates from PK model and stick into PD model. Uncertainty is not carried! You just take the point estimates. ('Cut' is a term in BUGS, INSERT BUGS LINK here) 
+
