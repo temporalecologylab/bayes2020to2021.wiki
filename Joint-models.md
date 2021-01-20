@@ -18,7 +18,9 @@ Random thought ... how is what we want to different from how observation models 
 ## More info 
 - We probably still need a good reference for joint estimation is best!
 
-- Cuts! Do the analysis for PK model, take the parameter estimates from PK model and stick into PD model. Uncertainty is not carried! You just take the point estimates. ('Cut' is a term in BUGS, INSERT BUGS LINK here) 
+- Cuts! Do the analysis for PK model, take the parameter estimates from PK model and stick into PD model. Uncertainty is not carried! You just take the point estimates. ('Cut' is a term in BUGS, as explained on page 40 [here](https://www.mrc-bsu.cam.ac.uk/wp-content/uploads/manual14.pdf))
+
+- For the discussion of people trying to implement Cuts in Stan, see these posts: [here ](https://groups.google.com/g/stan-users/c/ruxPAhBPI4A/m/Aj-BvWGOlEQJ) for someone trying to convert from BUGS, and [here ](https://groups.google.com/g/stan-users/c/LIPi6yKTykc/m/mbdSObrSOlQJ?pli=1) for someone who just wanted to learn more.
 
 - [PK/PD models - Cuts in Bayesian graphical models](https://link.springer.com/article/10.1007/s11222-014-9503-z)
 - Andrew Gelman's blog: [Don't get me started on 'cuts'](https://statmodeling.stat.columbia.edu/2016/02/20/dont-get-me-started-on-cut/)
