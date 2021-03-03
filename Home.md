@@ -18,6 +18,11 @@ Plan is mainly models with the occasional really good paper or video or such (ma
 * 23 Feb -- Faith
 * 2 March -- Dan
 * 9 March -- Mira
+* 16 March -- ??
+* 23 March -- ??
+* 30 March -- ??
+* 6 April -- ??
+* 13 April -- ??
 
 Week of ...
 * 22 September: Faith (catch up on Faith's discourse [here](https://discourse.mc-stan.org/t/dose-response-model-with-partial-pooling-on-maximum-value/17086/12))
