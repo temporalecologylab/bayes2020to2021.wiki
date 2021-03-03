@@ -23,7 +23,7 @@ Plan is mainly models with the occasional really good paper or video or such (ma
 * 30 March -- ??
 * 6 April -- ??
 * 13 April -- ??
-* After that ... Surf's up!
+* After that ... [Surf's up!](https://www.youtube.com/watch?v=q2WFDUGsNnM)
 
 Week of ...
 * 22 September: Faith (catch up on Faith's discourse [here](https://discourse.mc-stan.org/t/dose-response-model-with-partial-pooling-on-maximum-value/17086/12))
