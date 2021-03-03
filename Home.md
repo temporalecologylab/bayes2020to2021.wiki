@@ -19,7 +19,7 @@ Plan is mainly models with the occasional really good paper or video or such (ma
 * 2 March -- Dan
 * 9 March -- Mira
 * 16 March -- ??
-* 23 March -- ??
+* 23 March -- Cat
 * 30 March -- ??
 * 6 April -- Deirdre
 * 13 April -- ??
