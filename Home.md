@@ -14,7 +14,7 @@ Plan is mainly models with the occasional really good paper or video or such (ma
 * 26 Jan -- Cat
 * 2 Feb -- Deirdre 
 * 9 Feb -- Geoff
-* 16 Feb -- UBC on break
+_* 16 Feb -- UBC on break_
 * 23 Feb -- Faith
 * 2 March -- Dan
 * 9 March -- Mira
