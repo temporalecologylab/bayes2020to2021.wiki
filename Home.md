@@ -21,7 +21,7 @@ Plan is mainly models with the occasional really good paper or video or such (ma
 * 16 March -- ??
 * 23 March -- ??
 * 30 March -- ??
-* 6 April -- ??
+* 6 April -- Deirdre
 * 13 April -- ??
 * After that ... [Surf's up!](https://www.youtube.com/watch?v=q2WFDUGsNnM)
 
