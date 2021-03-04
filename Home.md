@@ -22,7 +22,7 @@ Plan is mainly models with the occasional really good paper or video or such (ma
 * 23 March -- Cat
 * 30 March -- ??
 * 6 April -- Deirdre
-* 13 April -- ??
+* 13 April -- Geoff
 * After that ... [Surf's up!](https://www.youtube.com/watch?v=q2WFDUGsNnM)
 
 Week of ...
