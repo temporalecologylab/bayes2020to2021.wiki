@@ -16,3 +16,5 @@ You asked for it! [A primer (a big one) on Stan](https://betanalpha.github.io/as
 [Useful github repository of Stan model version of statistical rethinking models](https://github.com/ssp3nc3r/rethinking)
 
 [Nested model example](http://rstudio-pubs-static.s3.amazonaws.com/64315_bc3a395edd104095a8384db8d9952f43.html)
+
+[Aki's 2021 Bayes class](https://avehtari.github.io/BDA_course_Aalto/gsu2021.html)
