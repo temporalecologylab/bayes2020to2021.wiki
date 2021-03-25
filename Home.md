@@ -22,7 +22,9 @@ Plan is mainly models with the occasional really good paper or video or such (ma
 * 23 March -- Cat
 * 30 March -- Mira
 * 6 April -- Deirdre
-* 13 April -- Geoff
+* _13 April -- Skip! (several people away)_
+* 20 April -- Geoff?
+* 27 April -- One last class to review [this maybe?](https://betanalpha.github.io/assets/case_studies/probability_theory.html)
 * After that ... [Surf's up!](https://www.youtube.com/watch?v=q2WFDUGsNnM)
 
 Week of ...
