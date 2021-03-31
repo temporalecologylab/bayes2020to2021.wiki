@@ -23,8 +23,8 @@ Plan is mainly models with the occasional really good paper or video or such (ma
 * 30 March -- Mira
 * 6 April -- Deirdre
 * _13 April -- Skip! (several people away)_
-* 20 April -- Geoff?
-* 27 April -- One last class to review [this maybe?](https://betanalpha.github.io/assets/case_studies/probability_theory.html)
+* 20 April -- Geoff
+* 27 April -- One last class to review [this through 4.1](https://betanalpha.github.io/assets/case_studies/probability_theory.html) so up to but not including Probability density f(x)s? **Why?** Why read into the middle of this section? The theory with no application is too hard ... so this gives us all a _taster_ application, and later we can read section 4 onward (re-reading a touch of what we'll end on here). 
 * After that ... [Surf's up!](https://www.youtube.com/watch?v=q2WFDUGsNnM)
 
 Week of ...
