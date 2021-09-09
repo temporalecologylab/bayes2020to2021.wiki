@@ -17,9 +17,9 @@ _We're meeting Tuesdays at 1pm PDT (potentially we may push back to 1:30pm if Ca
 * 2 November: Deirdre
 * 9 November Geoff (Cat attends)
 * 16 November: Lizzie
-* 23 November: Faith 
-* 30 November: tentative
-* 7 December: tentative 
+* 23 November: Cat
+* 30 November: Faith 
+* 7 December: tentative (Cat attends)
 
 ### Schedule thoughts for spring 2021
 Plan is mainly models with the occasional really good paper or video or such (maybe every 6-8 weeks?)
