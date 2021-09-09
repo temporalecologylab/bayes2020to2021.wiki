@@ -1,6 +1,24 @@
-Welcome to the bayes2020 wiki!
+Welcome to the bayesforever wiki!
 
-### Schedule
+### Schedule thoughts fall 2021
+* Cat may be reading [Ecological Forecasting](https://press.princeton.edu/books/hardcover/9780691160573/ecological-forecasting) and suggests chapters to read along
+* Lizzie may use her time to discuss and work on how to teach her grad class on Bayesian stuff next term
+* Lizzie will look into a class or two being on GP models
+
+## It's fall 2021! ... we're meeting Tuesdays at 1pm PDT (potentially we may push back to 1:30pm if Cat asks us to) here's what we're doing the week of 
+* 21 September: Deirdre updates on her phenology model! (Cat)
+* 28 September: Geoff updates (on survival model?)
+* 5 October: Cat 
+* 12 October: Lizzie updates on teaching Bayes thoughts
+* 19 October: Faith (Cat attends)
+* 2 November: Deirdre
+* 9 November Geoff (Cat attends)
+* 16 November: Lizzie
+* 23 November: Faith 
+* 30 November: tentative
+* 7 December: tentative 
+
+### Schedule thoughts for spring 2021
 Plan is mainly models with the occasional really good paper or video or such (maybe every 6-8 weeks?)
 * Aki's course 
 * Ben Lambert's book
@@ -8,7 +26,7 @@ Plan is mainly models with the occasional really good paper or video or such (ma
 * Write our own Metropolis-Hastings sampler (some links [here](https://umbertopicchini.wordpress.com/2017/12/18/tips-for-coding-a-metropolis-hastings-sampler/) and [here](https://stephens999.github.io/fiveMinuteStats/MH-examples1.html))
 * Tu/Th at 1pm PDT//4pm EDT (preference for Thursday if possible)
 
-## It's 2021! ... here's what we're doing the week of 
+## It's spring 2021! ... here's what we're doing the week of 
 * 12 Jan -- we read a primer on Bayesian Stats
 * 19 Jan -- report back on [joint model reading/sleuthing](https://github.com/lizzieinvancouver/bayes2020/wiki/Joint-models)
 * 26 Jan -- Cat
