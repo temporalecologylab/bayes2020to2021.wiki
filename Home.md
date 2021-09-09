@@ -2,12 +2,14 @@ Welcome to the bayesforever wiki!
 
 ### Schedule thoughts fall 2021
 _We're meeting Tuesdays at 1pm PDT (potentially we may push back to 1:30pm if Cat asks us to)_
+* Everyone likes project meetings, but also some readings (feelings on readings are more mixed) so keep the project meetings coming!
+* Geoff had a cool idea of trying to survey how people use Bayesian in eco-evo, what sorts of priors they use etc..
 * Cat may be reading [Ecological Forecasting](https://press.princeton.edu/books/hardcover/9780691160573/ecological-forecasting) and suggests chapters to read along
 * Lizzie may use her time to discuss and work on how to teach her grad class on Bayesian stuff next term
 * Lizzie will look into a class or two being on GP models
 
 ## It's fall 2021! ... here's what we're doing the week of 
-* 21 September: Deirdre updates on her phenology model! (Cat)
+* 21 September: (1) Geoff updates us on paper surveys we may start each class with (short), then (2) Deirdre updates on her phenology model! (Cat)
 * 28 September: Geoff updates (on survival model?)
 * 5 October: Cat 
 * 12 October: Lizzie updates on teaching Bayes thoughts
