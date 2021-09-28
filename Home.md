@@ -11,15 +11,15 @@ _We're meeting Tuesdays at 1pm PDT (potentially we may push back to 1:30pm if Ca
 ## It's fall 2021! ... here's what we're doing the week of 
 * 21 September: (1) Geoff updates us on paper surveys we may start each class with (short), then (2) Deirdre updates on her phenology model! (Cat)
 * 28 September: Geoff updates (on survival model?)
-* 5 October: Cat 
-* 12 October: Lizzie updates on teaching Bayes thoughts
-* 19 October: Faith (Cat attends)
-* 2 November: Deirdre
-* 9 November Geoff (Cat attends)
-* 16 November: Lizzie
-* 23 November: Cat
-* 30 November: Faith 
-* 7 December: tentative (Cat attends)
+* 6 October: Cat _(or Lizzie if Cat cannot make it?)_
+* 13 October: Mira
+* 20 October: Faith (Cat attends)
+* 3 November: Dan _(last Wednesday meeting)_
+* 9 November: OSPREE retreat! Read [Lemoine prior paper](https://onlinelibrary.wiley.com/doi/full/10.1111/oik.05985) and discuss priors sometime during retreat?
+* 16 November: Deirdre
+* 23 November: Geoff (Cat attends)
+* 30 November: Dan or Lizzie  
+* 7 December: Cat? (Cat attends)
 
 ### Schedule thoughts for spring 2021
 Plan is mainly models with the occasional really good paper or video or such (maybe every 6-8 weeks?)
