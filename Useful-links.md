@@ -17,4 +17,6 @@ You asked for it! [A primer (a big one) on Stan](https://betanalpha.github.io/as
 
 [Nested model example](http://rstudio-pubs-static.s3.amazonaws.com/64315_bc3a395edd104095a8384db8d9952f43.html)
 
+[Info on index variable approach (versus dummy variables)](https://solomonkurz.netlify.app/post/2020-12-09-multilevel-models-and-the-index-variable-approach/)
+
 [Aki's 2021 Bayes class](https://avehtari.github.io/BDA_course_Aalto/gsu2021.html)
