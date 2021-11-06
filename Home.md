@@ -18,7 +18,7 @@ _We're meeting Tuesdays at 1pm PDT (potentially we may push back to 1:30pm if Ca
 * 9 November: OSPREE retreat! Read [Lemoine prior paper](https://onlinelibrary.wiley.com/doi/full/10.1111/oik.05985) and discuss priors sometime during retreat?
 * 16 November: Deirdre
 * 23 November: Geoff (Cat attends)
-* 30 November: Dan _(or Lizzie? Tell Lizzie if so)_
+* 30 November:  Lizzie (or Dan?)
 * 7 December: Cat? (Cat attends)
 
 ### Schedule thoughts for spring 2021
