@@ -2,7 +2,7 @@
 
 You asked for it! [A primer (a big one) on Stan](https://betanalpha.github.io/assets/case_studies/stan_intro.html), by M. Betancourt
 
-[An Introduction to Bayesian Data Analysis for Cognitive Science](https://vasishth.github.io/bayescogsci/book/)
+[An Introduction to Bayesian Data Analysis for Cognitive Science](https://vasishth.github.io/bayescogsci/book/), recommended new book
 
 [Main page for Statistical Rethinking](https://xcelab.net/rm/statistical-rethinking/), which includes:
 1. Lectures and slides from Winter 2019 materials (new book)
