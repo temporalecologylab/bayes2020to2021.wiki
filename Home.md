@@ -1,4 +1,4 @@
-Welcome to the bayesforever wiki!
+Welcome to the bayesforever (or not) wiki!
 
 Current schedule for 2025: Tuesdays every other week at 3pm 
 
