@@ -21,4 +21,4 @@ _But you do NOT have to give a talk, you can also have organized notes to work t
 
 * [Modeling cold hardiness in grapes](https://github.com/temporalecologylab/bayesforeverornot/blob/master/Projects/Faith/DRCPresentation/DRC_workflow.pdf)
 * Joint model for [a project we all knew well](https://github.com/temporalecologylab/bayesforeverornot/blob/master/Projects/Cat/2020/presentations/bayes_jointmodel.pdf)
-* [https://github.com/lizzieinvancouver/pmm/blob/master/notes/talkspmm/phylabtalk.pdf](https://github.com/lizzieinvancouver/pmm/blob/master/notes/talkspmm/phylabtalk.pdf)
+* [Phylogenetic mixed model ](https://github.com/lizzieinvancouver/pmm/blob/master/notes/talkspmm/phylabtalk.pdf)
