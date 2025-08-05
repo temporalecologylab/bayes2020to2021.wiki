@@ -7,14 +7,15 @@ Welcome to the bayesforever (or not) wiki!
 **Where?** Tony Sinclair Room (room 225) in Biodiversity Research Centre 
 
 * 5 August -- discuss the format and everyone signs up for a week
-* 19 August **in Ralf Yorque (224) this week only!**
-* 2 September 
-* 16 September
-* 30 September
-* 14 October 
-* 28 October 
-* 11 or 18 November (TBD)
-* 25 or 2 December (TBD) 
+* 19 August **in Ralf Yorque (224) this week only!** -- Victor on HMM and seed production
+* 2 September -- Christophe and how tree grow (ring width)
+* 16 September -- Jenna about how far bumble bees forage
+* 30 September -- Mao on how species traits affect seed masting
+* 14 October -- Deirdre on marine biodiversity or Ken 
+* 28 October -- Christophe or Ken 
+* 4 November -- Aaron 
+* 18 November -- TBD/Victor
+* 2 December -- TBD/Victor 
 
 ## Examples of talks from previous meetings (years ago)
 _But you do NOT have to give a talk, you can also have organized notes to work through on the board etc._
