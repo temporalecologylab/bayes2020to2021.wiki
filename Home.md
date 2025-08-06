@@ -14,8 +14,9 @@ Welcome to the bayesforever (or not) wiki!
 * 14 October -- Deirdre on marine biodiversity or Ken 
 * 28 October -- Christophe or Ken 
 * 4 November -- Aaron 
-* 18 November -- TBD/Victor
-* 2 December -- TBD/Victor 
+* 18 November -- TBD
+* 2 December -- TBD
+* 16 December -- too late in term?
 
 ## Examples of talks from previous meetings (years ago)
 _But you do NOT have to give a talk, you can also have organized notes to work through on the board etc._
