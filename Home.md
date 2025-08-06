@@ -8,7 +8,7 @@ Welcome to the bayesforever (or not) wiki!
 
 * 5 August -- discuss the format and everyone signs up for a week
 * 19 August **in Ralf Yorque (224) this week only!** -- Victor on HMM and seed production
-* 2 September -- Christophe and how tree grow (ring width)
+* 2 September -- Christophe and how trees grow (ring width)
 * 16 September -- Jenna about how far bumble bees forage
 * 30 September -- Mao on how species traits affect seed masting
 * 14 October -- Deirdre on marine biodiversity or Ken 
